@@ -1,0 +1,6 @@
+.env
+node_modules/
+logs/
+nohup.out
+out/
+.DS_Store
